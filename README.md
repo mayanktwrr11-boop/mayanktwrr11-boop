@@ -32,6 +32,6 @@ Git workflows, API interaction, and Markdown documentation
 
 ## Connect With Me
 
-- LinkedIn : [mayanktwrr11]
+- LinkedIn : [www.linkedin.com/in/mayank-tanwar-647187454]
 
 - Email : [2601730144@krmu.edu.in]
